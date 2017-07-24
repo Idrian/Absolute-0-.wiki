@@ -1,4 +1,10 @@
-Absolute|0| wiki: 
-#Voxel converter library: voxc.js
+# Voxel converter library: voxc.js
 
+# Purpose: 
+
+# Scope: 
+
+# Initial setup:
+
+# Usage:
 
